@@ -2,18 +2,17 @@
 
 ## Index
 
-- [Introduction](https://github.com/HigorJardini/Near-Hackathon-22#introduction)
-  - [Basic Requirements](https://github.com/HigorJardini/Near-Hackathon-22#requirements)
-  - [Application dependencies](https://github.com/HigorJardini/Near-Hackathon-22#application-dependencies)
-  - [Build docker image](https://github.com/HigorJardini/Near-Hackathon-22#build-docker-image)
-  - [Running migrations](https://github.com/HigorJardini/Near-Hackathon-22#running-migrations)
-  - [Running development](https://github.com/HigorJardini/Near-Hackathon-22#running-development)
-  - [Running build](https://github.com/HigorJardini/Near-Hackathon-22#running-build)
-  - [Running tests](https://github.com/HigorJardini/Near-Hackathon-22#running-tests)
-- [Architecture](https://github.com/HigorJardini/Near-Hackathon-22#Architecture)
-  - [Modules Folder](https://github.com/HigorJardini/Near-Hackathon-22#modules)
-  - [Shared Folder](https://github.com/HigorJardini/Near-Hackathon-22#shared)
-- [API](https://github.com/HigorJardini/Near-Hackathon-22#api-endpoints)
+- [Introduction](#introduction)
+  - [Basic Requirements](#introduction)
+  - [Application dependencies](#application-dependencies)
+  - [Build docker image](#build-docker-image)
+  - [Running migrations](#running-migrations)
+  - [Running development](#running-development)
+  - [Running build](#running-build)
+  - [Running tests](#running-tests)
+- [Architecture](#architecture)
+  - [Modules Folder](#modules)
+  - [Shared Folder](#shared)
 
 
 ## Introduction
