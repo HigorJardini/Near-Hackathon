@@ -11,7 +11,7 @@ services:
         restart: unless-stopped
         environment:
             POSTGRES_USER: "near_user"
-            POSTGRES_PASSWORD: "near_password"
+            POSTGRES_PASSWORD: "change_me"
             POSTGRES_DB: "near"
         ports:
             - "5432:5432"

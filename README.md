@@ -5,21 +5,20 @@
 
 ## Index
 
-- [Introduction](https://github.com/HigorJardini/Near-Hackathon-22#introduction)
-  - [Basic Requirements](https://github.com/HigorJardini/Near-Hackathon-22#requirements)
-  - [Frontend Prototype](https://github.com/HigorJardini/Near-Hackathon-22#frontend-prototype)
-    - [Credits](https://github.com/HigorJardini/Near-Hackathon-22#credits)
-    - [Web](https://github.com/HigorJardini/Near-Hackathon-22#web)
-    - [Mobile](https://github.com/HigorJardini/Near-Hackathon-22#mobile)
-  - [Application dependencies](https://github.com/HigorJardini/Near-Hackathon-22#application-dependencies)
-  - [Build docker image](https://github.com/HigorJardini/Near-Hackathon-22#build-docker-image)
-  - [Running migrations](https://github.com/HigorJardini/Near-Hackathon-22#running-migrations)
-  - [Running development](https://github.com/HigorJardini/Near-Hackathon-22#running-development)
-  - [Running build](https://github.com/HigorJardini/Near-Hackathon-22#running-build)
-- [Architecture](https://github.com/HigorJardini/Near-Hackathon-22#Architecture)
-  - [Modules Folder](https://github.com/HigorJardini/Near-Hackathon-22#modules)
-  - [Shared Folder](https://github.com/HigorJardini/Near-Hackathon-22#shared)
-- [API](https://github.com/HigorJardini/Near-Hackathon-22#api-endpoints)
+- [Introduction](#introduction)
+  - [Basic Requirements](#introduction)
+  - [Frontend Prototype](#frontend-prototype)
+    - [Credits](#credits)
+    - [Web](#web)
+    - [Mobile](#mobile)
+  - [Application dependencies](#application-dependencies)
+  - [Build docker image](#build-docker-image)
+  - [Running migrations](#running-migrations)
+  - [Running development](#running-development)
+  - [Running build](#running-build)
+- [Architecture](#architecture)
+  - [Modules Folder](#modules)
+  - [Shared Folder](#shared)
 
 
 ## Introduction
@@ -150,4 +149,4 @@ $ yarn start
 
 ### Thank you! :)
 
-For doubts my profile on [Linkedin](www.linkedin.com/in/higorjardini).
+For doubts my profile on [Linkedin](https://www.linkedin.com/in/higorjardini).
